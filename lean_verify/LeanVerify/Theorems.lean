@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms dingo_gossip_stream_reentrancy_blocked
+#print axioms dingo_gossip_stream_underpaid_rejected
+#print axioms dingo_gossip_stream_zero_owner_rejected
+#print axioms dingo_gossip_stream_mint_preserves_cap
+#print axioms dingo_gossip_stream_mint_conserves_supply_diff
+end LeanVerify
